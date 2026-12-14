@@ -1,6 +1,6 @@
 # 代码写法（旧页三件套）
 
-> 平台：MMD 当前版旧页。字段上限、DOM 类名截至 2026-11 验证。
+> 平台：MMD 当前版旧页。字段上限、DOM 类名截至 2026-12 验证。
 > 这一章只给「够用、能抄」的模板；更深的边界以 `tavern-mmd` / `mmd-card-dev` 为准。
 
 ---
@@ -393,7 +393,7 @@ document.querySelector('.sb-trigger').onclick = function (e) {
 |---|---|---|
 | `replaceString` | 20000 字符 | 编辑器静默拒存 |
 | `findRegex` | 1000 字符 | —— |
-| 规则数 | 130 条 | —— |
+| 规则数 | 500 条（2026-12 实测；旧 130） | —— |
 | `scriptName` | 20 字 | —— |
 | `statusbar` | 200 字 | —— |
 | `beginning` | 4000 字 | —— |

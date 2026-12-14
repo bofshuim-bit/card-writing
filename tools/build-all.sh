@@ -15,6 +15,7 @@ files=(
   'references/pitfalls.md'
   'references/code-recipes.md'
   'references/review-checklist.md'
+  'references/source-facts.md'
 )
 titles=(
   '大原则：去小说化'
@@ -25,6 +26,7 @@ titles=(
   '技术落地与常见坑'
   '代码写法：三件套模板'
   '送审清单：平台三条退回标准'
+  '源码级事实（2026-12-14）'
 )
 
 {
@@ -33,7 +35,7 @@ titles=(
 
 > 本文件由 `tools/build-all.sh` 自动生成，请勿手改。改 `references/` 后重新构建。
 > 平台：魅魔岛（MMD）新页沙盒 / 当前版旧页。世界书格式通用，人设结构与平台无关。
-> 字段上限与 DOM 细节截至 2026-11 验证。许可：MIT。
+> 字段上限与 DOM 细节截至 2026-12 验证。许可：MIT。
 
 ## 目录
 
@@ -45,7 +47,8 @@ titles=(
 6. 技术落地与常见坑
 7. 代码写法：三件套模板
 8. 送审清单：平台三条退回标准
-9. 交付前自检
+9. 源码级事实（2026-12-14）
+10. 交付前自检
 
 ---
 HEADER
